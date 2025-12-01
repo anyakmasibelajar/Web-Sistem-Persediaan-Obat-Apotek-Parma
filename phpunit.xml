@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php"
+         colors="true"
+         verbose="true">
+  <testsuites>
+    <testsuite name="Project Test Suite">
+      <directory>./tests</directory>
+    </testsuite>
+  </testsuites>
+
+  <!-- Aktifkan Coverage -->
+  <coverage>
+    <include>
+      <directory>./modules</directory>  <!-- lokasi file yang ingin diuji -->
+    </include>
+    <report>
+      <html outputDirectory="coverage-report"/>
+      <text outputFile="php://stdout"/>
+    </report>
+  </coverage>
+
+  <!-- Tambahkan bagian ini >
+    <coverage processUncoveredFiles="true">
+        <include>
+            <directory suffix=".php">modules</directory>
+        </include>
+    </coverage>-->
+</phpunit>

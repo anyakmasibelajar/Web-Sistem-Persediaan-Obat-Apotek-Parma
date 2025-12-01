@@ -1,0 +1,13 @@
+PETUNJUK PENGGUNAAN - Aplikasi Persediaan Obat pada Apotek Parma
+
+1. Install XAMPP, Download disini https://www.apachefriends.org
+2. Setelah XAMPP terinstall, buka Xampp Control Panel lalu Start Apache dan MySQL.
+3. Download Aplikasi Persediaan Obat, lalu extract file dan ubah nama folder menjadi Aplikasi-Persediaan-Obat. 
+4. Kemudian copy folder Aplikasi-Persediaan-Obat dan paste ke folder ..\xampp\htdocs. 
+5. Kemudian buka browser dan masuk ke localhost/phpmyadmin, buat database baru dengan nama i_persediaan_obat.
+6. Import file i_persediaan_obat.sql yang ada difolder Database ke dalam database yang telah dibuat.
+7. Untuk membuka program ketikan localhost/Aplikasi-Persediaan-Obat.
+8. Login user : 
+Hak akses Super Admin 	: username: ernayafitri, pass: ernayafitri
+Hak akses Super Gudang 	: username: danang, pass: 123
+Hak akses Super Manajer : username: kadina, pass: 123

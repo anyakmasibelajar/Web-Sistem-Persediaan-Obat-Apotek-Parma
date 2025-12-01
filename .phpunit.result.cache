@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"ValidateNamaObatTest::testNamaKurangDari4Karakter":0.01,"ValidateNamaObatTest::testNamaLebihDari50Karakter":0.001,"ValidateNamaObatTest::testNamaHanyaAngka":0.001,"ValidateNamaObatTest::testNamaBerisiSimbol":0,"ValidateNamaObatTest::testNamaValid":0.001}}
